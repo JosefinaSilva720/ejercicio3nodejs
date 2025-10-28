@@ -1,0 +1,12 @@
+sol
+luna
+estrella
+mar
+montaña
+nube
+cielo
+fuego
+agua
+tierra
+
+
